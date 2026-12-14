@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+cookie.txt
+login_qr.png
+doc/
+api_server/node_modules/
